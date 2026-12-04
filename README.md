@@ -2,7 +2,7 @@
 
 Find the best 15 to 60 second moments in a long video, using only its subtitle file.
 
-AI clipping tools are everywhere right now. Most need a GPU, an account, or a subscription. `clipfinder` does the first, cheap step offline: it reads an `.srt` transcript and tells you **which timestamps are worth cutting** for TikTok, Reels and Shorts. No dependencies, pure Python 3.9+.
+AI clipping tools are everywhere right now. Most need a GPU, an account, or a subscription. `clipfinder` does the first, cheap step offline: it reads an `.srt` transcript and tells you **which timestamps are worth cutting** for TikTok, Reels and Shorts. No dependencies, pure Python 3.10+.
 
 ## How it scores a clip
 
