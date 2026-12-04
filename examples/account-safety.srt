@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:04,000
+Welcome back to the channel, today is a long one.
+
+2
+00:00:04,300 --> 00:00:08,300
+Before we start, here is the agenda for this video.
+
+3
+00:00:08,600 --> 00:00:12,600
+Why do accounts get hacked in 2026?
+
+4
+00:00:12,900 --> 00:00:16,900
+Because 80 percent of people reuse the same password.
+
+5
+00:00:17,200 --> 00:00:21,200
+That one mistake costs people their accounts every single day.
+
+6
+00:00:21,500 --> 00:00:25,900
+So here is the first thing you must do right now.
+
+7
+00:00:26,200 --> 00:00:31,000
+Turn on two factor login, and use an authenticator app, not SMS.
+
+8
+00:00:31,300 --> 00:00:35,300
+It takes two minutes and it is completely free.
+
+9
+00:00:35,600 --> 00:00:39,600
+Okay, moving on to something a bit more boring.
+
+10
+00:00:39,900 --> 00:00:44,700
+We also talk about the settings page and where to find it.
+
+11
+00:00:45,000 --> 00:00:49,800
+It is under the menu, and then under security, and so on.
+
+12
+00:00:50,100 --> 00:00:54,100
+Now, a warning about fake support messages.
+
+13
+00:00:54,400 --> 00:00:59,600
+Never click a link from someone who says your page will be deleted.
+
+14
+00:00:59,900 --> 00:01:05,100
+That is a scam, and the real platform never asks for your password.
+
+15
+00:01:05,400 --> 00:01:10,200
+If you already clicked, change your password and log out all devices.
+
+16
+00:01:10,500 --> 00:01:14,500
+How do you know the message is fake?
+
+17
+00:01:14,800 --> 00:01:19,200
+Look at the sender name, the spelling, and the link domain.
+
+18
+00:01:19,500 --> 00:01:23,900
+Scammers copy the logo but they cannot copy the real address.
+
+19
+00:01:24,200 --> 00:01:28,200
+Thanks for watching, and see you in the next one.
